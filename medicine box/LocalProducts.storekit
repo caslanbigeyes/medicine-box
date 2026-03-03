@@ -1,0 +1,110 @@
+{
+  "identifier" : "4A68C755-STORE-TEST-0001-000000000001",
+  "type" : "local",
+  "version" : 3,
+  "products" : [
+    {
+      "displayPrice" : "29.99",
+      "familyShareable" : false,
+      "internalID" : "F0001",
+      "localizations" : [
+        {
+          "description" : "一次购买，永久解锁所有 Pro 功能",
+          "displayName" : "永久高级版",
+          "locale" : "zh_CN"
+        }
+      ],
+      "productID" : "com.lilingfeng.medicinebox.pro.lifetime",
+      "referenceName" : "永久高级版",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "0",
+    "_developerTeamID" : "2S2LD627VU",
+    "_failTransactionsEnabled" : false,
+    "_locale" : "zh_CN",
+    "_storefront" : "CHN",
+    "_storeKitErrors" : [
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "G0001",
+      "localizations" : [
+
+      ],
+      "name" : "ProPlan",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "12.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "S0001",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "每年自动续费，可随时取消",
+              "displayName" : "年度会员",
+              "locale" : "zh_CN"
+            }
+          ],
+          "productID" : "com.lilingfeng.medicinebox.pro.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "年度会员",
+          "subscriptionGroupID" : "G0001",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        }
+      ]
+    }
+  ]
+}
